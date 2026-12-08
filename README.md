@@ -1,140 +1,61 @@
 <div align="center">
-
-<img src="logo.png" alt="INSIGHT SYNC Logo" width="130" height="130" />
-
-# ⚡ INSIGHT SYNC
-### Smart File & Folder Synchronization & High-Speed Multi-Target Transfer
-**Version 2.1.7 — Blazing Fast, MTP Mobile Phone Sync & Enterprise Safety**
-
-[![Version](https://img.shields.io/badge/Version-2.1.7-0078D4.svg?style=for-the-badge&logo=windows11&logoColor=white)](https://github.com/alarifi/insight-sync/releases/tag/v2.1.7)
-[![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011%20(64--bit)-00a4ef.svg?style=for-the-badge&logo=windows)](https://github.com/alarifi/insight-sync)
-[![Framework](https://img.shields.io/badge/.NET-8.0%20WPF%20(C%23)-512BD4.svg?style=for-the-badge&logo=dotnet)](https://dotnet.microsoft.com/)
-[![Phone Sync](https://img.shields.io/badge/Mobile-Android%20MTP%20Supported-success.svg?style=for-the-badge&logo=android)](https://software.insight-ye.com/)
-[![Publisher](https://img.shields.io/badge/Publisher-INSIGHT%20Tools-8a2be2.svg?style=for-the-badge)](https://software.insight-ye.com/)
-
-<p align="center">
-  <b>برنامج احترافي فائق السرعة لمزامنة ونسخ آلاف الملفات بلمح البصر، مع دعم المزامنة بين الأقراص والهاردات الخارجية وهواتف الأندرويد والكمبيوتر.</b><br>
-  A high-performance file synchronization and bulk data transfer platform for Windows. Features multi-source & multi-target Super Copy, connected mobile phone (MTP) sync, True Two-Way synchronization, and granular preview verification.
-</p>
-
----
-
-</div>
-
-## 📸 Interface Screenshots | واجهات البرنامج
-
-<div align="center">
-
-### 📊 1. Synchronization Tasks Dashboard
-<img src="dashboard.png" alt="Insight Sync Dashboard" width="900" />
-<p align="center"><i>لوحة التحكم الرئيسية: مراقبة حالة المهام المكتملة، قيد الانتظار، الأخطاء، وتشغيل كل المهام بنقرة واحدة.</i></p>
-
-<br/>
-
-### ⚙️ 2. Task Setup & Advanced Direction Rules
-<img src="task_setup.png" alt="Task Setup Dialog" width="900" />
-<p align="center"><i>إعداد المهام: دعم المزامنة باتجاهين (Two-Way)، التحديث الذكي (Update Only)، المرآة المطابقة (Mirror Exact)، والفلاتر المتقدمة.</i></p>
-
-<br/>
-
-### 🚀 3. Super Copy — Multi-Source & Multi-Target Engine
-<img src="super_copy.png" alt="Super Copy Interface" width="900" />
-<p align="center"><i>محرك النسخ الخارق: نقل من مصدر لعدة وجهات في نفس الوقت (مثل هارد وفلاشة معاً) أو تجميع مصادر متعددة لوجهة واحدة.</i></p>
-
+  <img src="./docs/assets/insight-sync-github-banner.png" alt="INSIGHT Sync Banner" width="100%" />
+  <h1>INSIGHT Sync (v2.1.7)</h1>
+  <p><strong>Multi-Target Folder Synchronization & Android USB MTP Transfer Utility</strong></p>
+  <p>
+    <a href="./README.ar.md">العربية</a> ·
+    <a href="https://software.insight-ye.com/software/insight-sync">Official Product Page</a> ·
+    <a href="https://github.com/alarifi/insight-sync/releases">GitHub Releases</a>
+  </p>
 </div>
 
 ---
 
-## 🌟 Superpowers & Features | أهم المميزات التنافسية
+## Overview & Problem Solved
+Automates folder backups, two-way synchronization, and USB phone media transfers without cloud subscriptions.
 
-### 🇸🇦 المميزات الحصرية (بالعربية)
+- **Version & Status:** `v2.1.7` — **Stable** (Released `2026-11-02`)
 
-1. 🚀 **محرك النسخ الخارق (Super Copy Turbo Engine)**:
-   - نسخ ونقل آلاف الملفات الضخمة بسرعات قياسية تفوق أداء ناسخ الويندوز التقليدي.
-   - **من مصدر واحد إلى عدة وجهات (One Source -> Multiple Targets)**: إمكانية أخذ نسخة احتياطية على قرص خارجي وفلاشة USB في نفس اللحظة بنقرة واحدة.
-   - **من عدة مصادر لوجهة واحدة (Multiple Sources -> One Target)**: تجميع مجلدات متفرقة إلى مجلد مركزي واحد بكل سهولة.
-   - خيارات احترافية: التحقق من صحة الملفات المنقولة (`Verify files`)، تخطي الملفات الموجودة (`Skip existing`)، والحفاظ على التواريخ الأصلية (`Preserve timestamps`).
+## Key Features
+- Two-Way Sync, Exact Mirror, Update-Only, and Super Copy multi-target modes.
+- Direct Android MTP device browsing & transfer over USB.
+- Collision & exclusion rules with preview support.
 
-2. 📱 **المزامنة الحصرية مع الهواتف الذكية (Phone & Android MTP Sync)**:
-   - يدعم بروتوكول **MTP (MediaDevices)** المدمج لنقل ومزامنة الصور والفيديوهات والملفات مباشرة بين **هواتف الأندرويد والكمبيوتر** عبر كابل USB مباشرة عبر زر **Device** دون الحاجة لتثبيت تطبيقات وسيطة على الهاتف!
-   - المزامنة السلسة بين الأقراص الداخلية (C/D/E)، الهاردات الخارجية (External HDDs / SSDs)، ووحدات التخزين الشبكية وفلاشات USB.
+## Practical Use Cases
+- Backing up work folders to multiple USB drives simultaneously.
+- Copying photos from an Android phone to PC folders.
 
-3. 🔄 **أوضاع مزامنة ذكية تناسب كافة الاحتياجات**:
-   - **مزامنة باتجاهين حقيقية (True Two-Way Sync)**: تتبع ذكي للملفات المحدثة في كلا الجانبين وحل التعارضات تلقائياً.
-   - **التحديث فقط (Update Only - Safest)**: نقل الملفات الجديدة والمعدلة فقط وهو الوضع الأكثر أماناً لحماية الملفات الأصلية.
-   - **المرآة المطابقة (Mirror Exact)**: جعل المجلد الهدف نسخة طبق الأصل من المصدر مع التنبيه الذكي.
-   - **نسخ الكل (Copy All)**: نسخ شامل لكافة الملفات المستهدفة.
+## Interface Screenshots
+- Official UI screenshots will be synced to `docs/screenshots/` upon repository rollout.
 
-4. 🛡️ **الأمان والتحقق المسبق (Zero-Risk Preview)**:
-   - ميزة **Preview** الاستباقية لمعاينة قائمة الملفات وحجمها والإجراءات التي ستتم قبل نقل أي ملف، لحماية بياناتك من أي خطأ غير مقصود.
-   - فلاتر متقدمة للتضمين والاستثناء (مثل استثناء صيغ معينة `*.tmp` أو مجلدات التطوير `node_modules`).
+## Direct Downloads & Integrity Verification
+| Edition | Download Link | File Size | SHA-256 Checksum |
+|---|---|---|---|
+| **Setup Installer** | [INSIGHT_SYNC_Setup_v2.1.7.exe](https://github.com/alarifi/insight-sync/releases/download/v2.1.7/INSIGHT_SYNC_Setup_v2.1.7.exe) | 4.59 MB (4,810,312 bytes) | `81c8203814dc9d6d1116fb32db7f8068bb3d88b68768bc142fb0f76d1f66c914` |
 
-5. ⚡ **أداء خفيف وواجهة عصرية**:
-   - واجهة مستخدم مبنية بـ **WPF & C# (.NET 8)** مع وضع ليلي فاخر ومؤشرات صحة النظام (System Health Monitor Live).
-   - حجم البرنامج خفيف جداً (~4.8 ميجابايت للمثبت و ~3.3 ميجابايت للمحمولة).
+> **Note:** SHA-256 verifies file integrity against corruption or tampering; it is **not** an Authenticode digital signature. Executables are currently unsigned.
 
----
+## System Requirements
+Windows 10 / 11 (x64) · .NET 8 Desktop Runtime (x64).
 
-### 🇬🇧 English Overview & Key Features
+## Installation
+Download `INSIGHT_SYNC_Setup_v2.1.7.exe`, verify SHA-256, and install.
 
-- **Multi-Source & Multi-Target Super Copy**: Blazing-fast parallel file pipeline allowing 1-to-N or N-to-1 backup flows simultaneously.
-- **Direct Smartphone MTP Integration**: Seamlessly sync and backup photos, music, and documents to/from Android and connected mobile devices via native `MediaDevices` protocol.
-- **True Two-Way Sync Engine**: Real-time state tracking and conflict detection across local drives and external disks.
-- **Smart Synchronization Policies**: Flexible modes including Update Only (safest), Copy All, and Exact Mirror.
-- **Comprehensive Pre-Execution Preview**: Inspect every pending copy, update, or sync action before a single byte is touched.
-- **Fine-Grained Filtering**: Glob pattern filters for file inclusions and exclusions (e.g. `*.pdf`, `node_modules/*`, `*.tmp`).
-- **Engineered on .NET 8 & WPF**: Ultra-lightweight memory footprint with zero cloud dependencies and 100% offline security.
+## Quick Usage Guide
+Pick source and destination folders, select sync direction/mode, review exclusions, and run.
 
----
+## Known Limitations & Warnings
+WARNING: Exact Mirror mode deletes extra files in the destination folder to match the source—always preview before running. Android MTP throughput depends on USB cable and device MTP implementation. Portable build pending; binary is unsigned.
 
-## 💾 Downloads | روابط التحميل
-
-| الإصدار / الحزمة | نوع الملف | الحجم | الوصف | التحميل المباشر |
-| :--- | :---: | :---: | :--- | :---: |
-| **INSIGHT SYNC Setup v2.1.7** | `.exe` (Installer) | ~4.8 MB | برنامج التثبيت الرسمي لنظام ويندوز مع أيقونات سطح المكتب وقائمة ابدأ | [⬇️ تحميل التثبيت الرسمي (Setup.exe)](https://github.com/alarifi/insight-sync/releases/download/v2.1.7/INSIGHT_SYNC_Setup_v2.1.7.exe) |
-
----
-
-## 💻 System Requirements | متطلبات التشغيل
-
-- **Operating System**: Windows 11 / Windows 10 / Windows 8.1 (64-bit).
-- **Runtime**: .NET Desktop Runtime 8.0 (x64).
-- **RAM**: 512 MB minimum.
-- **Storage**: ~25 MB free space.
-- **Connectivity**: USB for external storage drives & smartphone MTP sync.
-
----
-
-## 🏢 Publisher & Support | المطور والدعم الفني
-
-Developed and published with pride by **INSIGHT Tools**.
-- **Official Website**: [https://software.insight-ye.com/](https://software.insight-ye.com/)
-- **Repository**: [alarifi/insight-sync](https://github.com/alarifi/insight-sync)
-- **Feedback & Issues**: Please report any bugs or submit feature suggestions via GitHub Issues.
-
----
-
-<div align="center">
-  <sub>Copyright © 2026 INSIGHT Tools. All rights reserved.</sub>
-</div>
+## Frequently Asked Questions
+**Q: Does Exact Mirror delete files?**
+Yes, it deletes destination files not present in the source.
 
 
----
+## License & Privacy
+- **License:** Freemium / Pro ($14.99 lifetime).
+- **Privacy:** Transfers occur strictly locally over disk/USB.
 
-## ⭐ Rate This App | قيّم تجربتك
-
-Have you tried **insight-sync**? Please share an honest 1–5 star rating and suggestions to help us improve.
-
-هل جربت البرنامج؟ شارك تقييمك الصادق من 1 إلى 5 نجوم وملاحظاتك لتساعدنا على تطويره.
-
-**[⭐ Rate this app / قيّم البرنامج](https://github.com/alarifi/insight-sync/issues/new?template=rate-your-experience.yml)**
-
-> GitHub sign-in is required. Reviews posted as Issues are public; do not share private information. The GitHub repository Star button is a separate way to show support, not a 1–5 rating.
-
-
----
-
-### Official Insight Software Website & Support | الموقع الرسمي والدعم
-
-- **Software website | موقع البرامج:** https://software.insight-ye.com/
-- **Technical support | الدعم الفني:** [info@insight-ye.com](mailto:info@insight-ye.com)
+## Support & Official Website
+- **Official Website:** [https://software.insight-ye.com/software/insight-sync](https://software.insight-ye.com/software/insight-sync)
+- **Issue Tracker:** [GitHub Issues](https://github.com/alarifi/insight-sync/issues)
